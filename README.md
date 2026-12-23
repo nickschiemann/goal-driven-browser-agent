@@ -170,7 +170,7 @@ Screenshots are in `results/sample_trace/steps/`.
 
 ## Development
 
-Built with AI assistance (Claude). Reported numbers come from the scripts and result files in this repository.
+Built with Python and Claude. Reported numbers come from the scripts and result files in this repository.
 
 ## Licence
 
