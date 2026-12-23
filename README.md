@@ -5,7 +5,7 @@
 
 **Research question.** How often does a small local model claim success falsely on web tasks, and does a second, separate relevance check reduce it?
 
-**Short answer** (8 goals, 3 repeats each, development set): false claims fell from 5 to 0 of 24 runs; correct runs were 21/24 with the check and 18/24 without, at about twice the run time. The check's prompt was tuned on these goals, so treat this as an upper bound.
+**Short answer** (8 goals, 3 repeats each, development set): false claims fell from 5 to 0 of 24 runs; correct runs were 21/24 with the check and 18/24 without, at about twice the run time. The check's prompt was tuned on these goals, so these figures are likely optimistic. The 24 runs are 8 goals × 3 repeats and are not independent, so no interval is reported.
 
 Give it a goal and a start URL. It opens a headless Chromium, looks at the page, picks one action at a time, and stops when it has an answer it can back up with a quote from a page it actually read.
 
