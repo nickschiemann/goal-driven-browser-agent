@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "Goal-driven browser agent with verified answers"
+authors:
+  - family-names: Schiemann
+    given-names: Nick
+license: MIT
+repository-code: "https://github.com/nickschiemann/goal-driven-browser-agent"
+date-released: "2026-12-23"

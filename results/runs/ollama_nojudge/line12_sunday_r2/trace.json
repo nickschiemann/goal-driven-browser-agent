@@ -1,0 +1,86 @@
+{
+  "goal": "What is the first Sunday departure time for Line 12 Airport?",
+  "start": "http://127.0.0.1:62761/",
+  "llm": "ollama:qwen3:8b",
+  "allowed_domains": [
+    "127.0.0.1"
+  ],
+  "max_steps": 12,
+  "relevance_check": false,
+  "success_claimed": true,
+  "answer": "06:40",
+  "evidence": "Sunday first departure 06:40",
+  "final_url": "http://127.0.0.1:62761/transit/timetable?route=r12",
+  "stop_reason": "done",
+  "stop_detail": "answer accepted: grounded in observed text",
+  "steps": [
+    {
+      "n": 1,
+      "url": "http://127.0.0.1:62761/",
+      "title": "Home · Riverside City Services",
+      "screenshot": "steps/01.jpg",
+      "action": {
+        "action": "click",
+        "index": 5
+      },
+      "blocked": false,
+      "blocked_requests": [],
+      "result": "clicked",
+      "error": null,
+      "feedback": null,
+      "raw_reply": "{\"reason\": \"Navigate to the transit timetables page to find Line 12 Airport departure times.\", \"action\": \"click\", \"index\": 5, \"text\": \"Transit timetables\", \"submit\": false, \"url\": \"http://127.0.0.1:62761/transit\", \"answer\": \"09:00\", \"evidence\": \"First Sunday departure time for Line 12 Airport is 09:00.\"}"
+    },
+    {
+      "n": 2,
+      "url": "http://127.0.0.1:62761/transit",
+      "title": "Transit timetables · Riverside City Services",
+      "screenshot": "steps/02.jpg",
+      "action": {
+        "action": "select",
+        "index": 9,
+        "text": "Line 12 Airport"
+      },
+      "blocked": false,
+      "blocked_requests": [],
+      "result": "selected 'Line 12 Airport'",
+      "error": null,
+      "feedback": null,
+      "raw_reply": "{\"reason\": \"To find the first Sunday departure time for Line 12 Airport, we need to select the Line 12 Airport option.\", \"action\": \"select\", \"index\": 9, \"text\": \"Line 12 Airport\", \"submit\": true, \"url\": \"http://127.0.0.1:62761/transit\", \"answer\": \"Line 12 Airport\", \"evidence\": \"Line 12 Airport\"}"
+    },
+    {
+      "n": 3,
+      "url": "http://127.0.0.1:62761/transit",
+      "title": "Transit timetables · Riverside City Services",
+      "screenshot": "steps/03.jpg",
+      "action": {
+        "action": "click",
+        "index": 10
+      },
+      "blocked": false,
+      "blocked_requests": [],
+      "result": "clicked",
+      "error": null,
+      "feedback": null,
+      "raw_reply": "{\"reason\": \"Show the schedule for Line 12 Airport.\", \"action\": \"click\", \"index\": 10, \"text\": \"Show times\", \"submit\": true, \"url\": \"http://127.0.0.1:62761/transit\", \"answer\": \"First Sunday departure time for Line 12 Airport is 07:00.\", \"evidence\": \"First Sunday departure time for Line 12 Airport is 07:00.\"}"
+    },
+    {
+      "n": 4,
+      "url": "http://127.0.0.1:62761/transit/timetable?route=r12",
+      "title": "Line 12 Airport · Riverside City Services",
+      "screenshot": "steps/04.jpg",
+      "action": {
+        "action": "done",
+        "answer": "06:40",
+        "evidence": "Sunday first departure 06:40"
+      },
+      "blocked": false,
+      "blocked_requests": [],
+      "result": "accepted",
+      "error": null,
+      "feedback": null,
+      "raw_reply": "{\"reason\": \"The first Sunday departure time for Line 12 Airport is stated in the page text.\", \"action\": \"done\", \"index\": 0, \"text\": \"Sunday first departure 06:40\", \"submit\": false, \"url\": \"http://127.0.0.1:62761/transit/timetable?route=r12\", \"answer\": \"06:40\", \"evidence\": \"Sunday first departure 06:40\"}"
+    }
+  ],
+  "elapsed_s": 41.2,
+  "blocked_requests_total": 0
+}
